@@ -1,7 +1,7 @@
 import openmc
 
 
-def create_cylindrical_pin(fuel_radius, clad_inner_radius, clad_outer_radius, pitch, fuel_material, gap_material, clad_material, moderator_material) -> openmc.Geometry:
+def create_cylindrical_pin(fuel_radius, clad_inner_radius, clad_outer_radius, pitch, fuel_material, gap_material, clad_material, moderator_material) -> openmc.Universe:
     """Create a cylindrical pin geometry with fuel, cladding, and moderator.
 
     Parameters
@@ -25,8 +25,8 @@ def create_cylindrical_pin(fuel_radius, clad_inner_radius, clad_outer_radius, pi
 
     Returns
     -------
-    openmc.Geometry
-        The geometry object representing the cylindrical pin.
+    openmc.Universe
+        The universe object representing the cylindrical pin.
     """
     # Create surfaces for fuel, cladding, and moderator
     fuel_surface = openmc.ZCylinder(r=fuel_radius)
